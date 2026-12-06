@@ -6,6 +6,13 @@
     <description>Daily news briefing — AI &amp; Technology, IT Industry, Recruitment &amp; HR. Pune Edition.</description>
     <language>en</language>
     <item>
+      <title>The Morning Bloom — Sunday, December 6, 2026</title>
+      <link>https://gnaidu05.github.io/bloom/editions/2026-12-06.html</link>
+      <guid>https://gnaidu05.github.io/bloom/editions/2026-12-06.html</guid>
+      <pubDate>Sun, 06 Dec 2026 01:00:00 GMT</pubDate>
+      <description>OpenAI’s annualized revenue reportedly hovers at $50B · The demand for frontier intelligence · Joint statement on transition to post-quantum cryptography · The most important indicator in AI hasn’t turned red yet · Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup · Mixpanel discloses new security breach impacting customers · TSMC adds $100B to Arizona factory because everyone is thirsty for chips · BITS Pilani placements 2026-27: Over 900 students get offers, average salary at ₹30.5 LPA; which companies are · IIT's million-rupee question: How much of that salary is assured</description>
+    </item>
+    <item>
       <title>The Morning Bloom — Friday, November 20, 2026</title>
       <link>https://gnaidu05.github.io/bloom/editions/2026-11-20.html</link>
       <guid>https://gnaidu05.github.io/bloom/editions/2026-11-20.html</guid>
@@ -137,13 +144,6 @@
       <guid>https://gnaidu05.github.io/bloom/editions/2026-11-02.html</guid>
       <pubDate>Mon, 02 Nov 2026 01:00:00 GMT</pubDate>
       <description>Fair use benefits everyone · An updated Model Spec for more capable and beneficial AI · Judge allows NAACP lawsuit over xAI data center pollution to move forward · OpenAI reportedly lowers funding target for new round · Ollie, a privacy-focused AI assistant, is shutting down · Northflank security breach leads to abuse of customers' AI API keys · FBI links $6.3 billion Binance crypto heist to North Korean hackers · IIM Bangalore records 100% summer placements; consulting accounts for half of offers · From AI Startups to Fashion, here’s a look at IIM Ahmedabad’s Summer Placements 2028</description>
-    </item>
-    <item>
-      <title>The Morning Bloom — Saturday, October 31, 2026</title>
-      <link>https://gnaidu05.github.io/bloom/editions/2026-10-31.html</link>
-      <guid>https://gnaidu05.github.io/bloom/editions/2026-10-31.html</guid>
-      <pubDate>Sat, 31 Oct 2026 01:00:00 GMT</pubDate>
-      <description>We urgently need to monitor AI agents’ actions in real time · Anthropic expected to receive high ‘junk’ rating from credit agencies following IPO, FT report says · DoorDash said it’s only received ‘several hundred’ orders from AI agents · Credit Saison achieves 954% ROI in a ChatGPT Enterprise pilot · Gemini 4 Carbon: Our next frontier model · AWS will be a $1T business, Jassy says — but first, it will spend big · AWS installs an AI accelerator every 14 seconds and eyes $1 trillion annual revenue · From Bengaluru to Boston: How ShiftToTech Helps Professionals Switch to AI, DevOps and Data Jobs · These companies are cutting jobs globally</description>
     </item>
   </channel>
 </rss>
