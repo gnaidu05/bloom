@@ -6,6 +6,13 @@
     <description>Daily news briefing — AI &amp; Technology, IT Industry, Recruitment &amp; HR. Pune Edition.</description>
     <language>en</language>
     <item>
+      <title>The Morning Bloom — Monday, December 7, 2026</title>
+      <link>https://gnaidu05.github.io/bloom/editions/2026-12-07.html</link>
+      <guid>https://gnaidu05.github.io/bloom/editions/2026-12-07.html</guid>
+      <pubDate>Mon, 07 Dec 2026 01:00:00 GMT</pubDate>
+      <description>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ · Joint statement from OpenAI and Anthropic on recent advances in cryptography · Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation · Expanding AI access for California’s public servants · The biggest obstacle to runaway AI is paying for compute · The state with the most AI-related layoffs – and what it costs per person · UK tells public services to stop paying the ransomware racket · HR systems could run thousands of simulations per second to guide workforce decisions by 2030: Report · IIT placements 2026-27: AI, robotics and chip roles gain ground as hiring shifts</description>
+    </item>
+    <item>
       <title>The Morning Bloom — Sunday, December 6, 2026</title>
       <link>https://gnaidu05.github.io/bloom/editions/2026-12-06.html</link>
       <guid>https://gnaidu05.github.io/bloom/editions/2026-12-06.html</guid>
@@ -137,13 +144,6 @@
       <guid>https://gnaidu05.github.io/bloom/editions/2026-11-03.html</guid>
       <pubDate>Tue, 03 Nov 2026 01:00:00 GMT</pubDate>
       <description>Raising the quality of insights in agentic analytics · Trajectory raises $45M to make AI model training accessible to nontechnical experts · Omen AI adds liquid know-how in $16 million Aquatic Labs acquisition · Y Combinator’s Garry Tan uses AI agents so much, he spends up to $200K a year on tokens · 42AI comes out of stealth with $62.5M and a world model that can ‘predict human behavior’ · Google disrupts million-device XCPE Android malware botnet, bans TV box maker · Oracle gobbles $20 billion borrowing limit a week after setting it · The CHRO-CFO equation: Why HR must prove the value of every people investment · Employee experience investments get an outcome-led reset</description>
-    </item>
-    <item>
-      <title>The Morning Bloom — Monday, November 2, 2026</title>
-      <link>https://gnaidu05.github.io/bloom/editions/2026-11-02.html</link>
-      <guid>https://gnaidu05.github.io/bloom/editions/2026-11-02.html</guid>
-      <pubDate>Mon, 02 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Fair use benefits everyone · An updated Model Spec for more capable and beneficial AI · Judge allows NAACP lawsuit over xAI data center pollution to move forward · OpenAI reportedly lowers funding target for new round · Ollie, a privacy-focused AI assistant, is shutting down · Northflank security breach leads to abuse of customers' AI API keys · FBI links $6.3 billion Binance crypto heist to North Korean hackers · IIM Bangalore records 100% summer placements; consulting accounts for half of offers · From AI Startups to Fashion, here’s a look at IIM Ahmedabad’s Summer Placements 2028</description>
     </item>
   </channel>
 </rss>
