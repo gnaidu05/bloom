@@ -6,6 +6,13 @@
     <description>Daily news briefing — AI &amp; Technology, IT Industry, Recruitment &amp; HR. Pune Edition.</description>
     <language>en</language>
     <item>
+      <title>The Morning Bloom — Tuesday, December 8, 2026</title>
+      <link>https://gnaidu05.github.io/bloom/editions/2026-12-08.html</link>
+      <guid>https://gnaidu05.github.io/bloom/editions/2026-12-08.html</guid>
+      <pubDate>Tue, 08 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up · Instinct and DoorDash team up for agent-led deliveries · Cohere updates its open source transcription model, launches a nano version · Tesla, SpaceX call off merger over disagreements on valuation · QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety · HashiCorp GitHub breach exposes keys used to publish software · Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach · IT Ministry’s Bhashini portal offers 30 internship slots with Rs 20,000 monthly stipend · Nextech Human Capital Summit: The Future of AI and Workforce Skills</description>
+    </item>
+    <item>
       <title>The Morning Bloom — Monday, December 7, 2026</title>
       <link>https://gnaidu05.github.io/bloom/editions/2026-12-07.html</link>
       <guid>https://gnaidu05.github.io/bloom/editions/2026-12-07.html</guid>
@@ -137,13 +144,6 @@
       <guid>https://gnaidu05.github.io/bloom/editions/2026-11-04.html</guid>
       <pubDate>Wed, 04 Nov 2026 01:00:00 GMT</pubDate>
       <description>AI inference startup Fal doubles its valuation to $16B as demand surges · Anthropic is working on a system to prove AI models’ identity · How “reverse game theory” could keep AI agents in check · How Cisco defends at machine speed with OpenAI · Apple may try to increase revenue by doing…something with third-party AI apps · Apple's Mac business is booming, but the memory market has other plans · Broadcom denied names of cloud providers backing VMware merger challenge · AI is changing jobs, not just tasks. Are you redesigning work? · Kannada activists visit tech companies seeking recruitment data</description>
-    </item>
-    <item>
-      <title>The Morning Bloom — Tuesday, November 3, 2026</title>
-      <link>https://gnaidu05.github.io/bloom/editions/2026-11-03.html</link>
-      <guid>https://gnaidu05.github.io/bloom/editions/2026-11-03.html</guid>
-      <pubDate>Tue, 03 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Raising the quality of insights in agentic analytics · Trajectory raises $45M to make AI model training accessible to nontechnical experts · Omen AI adds liquid know-how in $16 million Aquatic Labs acquisition · Y Combinator’s Garry Tan uses AI agents so much, he spends up to $200K a year on tokens · 42AI comes out of stealth with $62.5M and a world model that can ‘predict human behavior’ · Google disrupts million-device XCPE Android malware botnet, bans TV box maker · Oracle gobbles $20 billion borrowing limit a week after setting it · The CHRO-CFO equation: Why HR must prove the value of every people investment · Employee experience investments get an outcome-led reset</description>
     </item>
   </channel>
 </rss>
