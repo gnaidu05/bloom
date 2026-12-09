@@ -6,6 +6,13 @@
     <description>Daily news briefing — AI &amp; Technology, IT Industry, Recruitment &amp; HR. Pune Edition.</description>
     <language>en</language>
     <item>
+      <title>The Morning Bloom — Wednesday, December 9, 2026</title>
+      <link>https://gnaidu05.github.io/bloom/editions/2026-12-09.html</link>
+      <guid>https://gnaidu05.github.io/bloom/editions/2026-12-09.html</guid>
+      <pubDate>Wed, 09 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers · The creator of Pokémon Go has built an AI model that mirrors the real world · Concept raises $18M to teach AI agents how to be good coworkers · Canva launches Cora, a new AI assistant, after layoffs and slowing growth · Nori launches an AI agent to help families manage their everyday lives · Microsoft releases Windows 10 KB5134642 extended security update · Google unveils Nano Banana 3 image model supporting transparency and layers · IIT Delhi Placements 2026: 315 PPOs among 1,270 offers; 35 international jobs secured · Audi to cut another 12,500 jobs in coming years</description>
+    </item>
+    <item>
       <title>The Morning Bloom — Tuesday, December 8, 2026</title>
       <link>https://gnaidu05.github.io/bloom/editions/2026-12-08.html</link>
       <guid>https://gnaidu05.github.io/bloom/editions/2026-12-08.html</guid>
@@ -137,13 +144,6 @@
       <guid>https://gnaidu05.github.io/bloom/editions/2026-11-05.html</guid>
       <pubDate>Thu, 05 Nov 2026 01:00:00 GMT</pubDate>
       <description>Meta acquires AI coding startup Conductor · Almost no one uses AI agents to book their Uber, company says · Securing the agentic enterprise with data lineage · Open source AI is booming. Hugging Face explains who profits. · Building on open source AI? Hugging Face’s policy chief on the costs, risks, and trade-offs · AMD's record quarter: Data center business doubles, while gaming craters · AMD on track to overtake Intel as biggest x86 outfit · Festive hiring rush exposes a deeper risk: Who is really joining the workforce? · AI is changing the IT career ladder: How to move from routine tasks to higher-value roles</description>
-    </item>
-    <item>
-      <title>The Morning Bloom — Wednesday, November 4, 2026</title>
-      <link>https://gnaidu05.github.io/bloom/editions/2026-11-04.html</link>
-      <guid>https://gnaidu05.github.io/bloom/editions/2026-11-04.html</guid>
-      <pubDate>Wed, 04 Nov 2026 01:00:00 GMT</pubDate>
-      <description>AI inference startup Fal doubles its valuation to $16B as demand surges · Anthropic is working on a system to prove AI models’ identity · How “reverse game theory” could keep AI agents in check · How Cisco defends at machine speed with OpenAI · Apple may try to increase revenue by doing…something with third-party AI apps · Apple's Mac business is booming, but the memory market has other plans · Broadcom denied names of cloud providers backing VMware merger challenge · AI is changing jobs, not just tasks. Are you redesigning work? · Kannada activists visit tech companies seeking recruitment data</description>
     </item>
   </channel>
 </rss>
