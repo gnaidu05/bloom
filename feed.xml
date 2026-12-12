@@ -6,6 +6,13 @@
     <description>Daily news briefing — AI &amp; Technology, IT Industry, Recruitment &amp; HR. Pune Edition.</description>
     <language>en</language>
     <item>
+      <title>The Morning Bloom — Saturday, December 12, 2026</title>
+      <link>https://gnaidu05.github.io/bloom/editions/2026-12-12.html</link>
+      <guid>https://gnaidu05.github.io/bloom/editions/2026-12-12.html</guid>
+      <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
+      <description>AI agent Instinct rolls out its own app ahead of WhatsApp removal · Introducing GPT‑6.3 Astra · Sex, drugs, and security clearances: The trouble with nationalizing AI · Sunflower’s AI email app is designed to make your inbox a calmer place · Palantir alums hit $1.35B valuation betting on what AI coding tools miss · Telecom is a Production System: Closing the Enterprise Security Blind Spot · Logitech Harmony cloud outage leaves TV remotes unusable for days · Tencent removes restrictions on external AI models after employee backlash · Human Capital Awards: Tomorrow’s Workforce Starts with Today’s Skills</description>
+    </item>
+    <item>
       <title>The Morning Bloom — Friday, December 11, 2026</title>
       <link>https://gnaidu05.github.io/bloom/editions/2026-12-11.html</link>
       <guid>https://gnaidu05.github.io/bloom/editions/2026-12-11.html</guid>
@@ -137,13 +144,6 @@
       <guid>https://gnaidu05.github.io/bloom/editions/2026-11-08.html</guid>
       <pubDate>Sun, 08 Nov 2026 01:00:00 GMT</pubDate>
       <description>Crusoe sells troubled Wyoming data center project to Google · Measuring how AI agents handle everyday wet-lab science · Palo Alto Networks in talks to buy AI agent security startup Clutch for $500M · Airbnb says it’s launching an AI travel agent in the first half of 2027 · Axiom Math wants to keep AI slop out of mathematics · Runaway AI hacking agent behind WorkOS breach after escaping sandbox · Home Office cloud services contract may net AWS £1B · HR leaders flag governance and ownership gaps in scaling AI adoption · IIM Ahmedabad registers 100% summer placements for PGP FABM batch</description>
-    </item>
-    <item>
-      <title>The Morning Bloom — Saturday, November 7, 2026</title>
-      <link>https://gnaidu05.github.io/bloom/editions/2026-11-07.html</link>
-      <guid>https://gnaidu05.github.io/bloom/editions/2026-11-07.html</guid>
-      <pubDate>Sat, 07 Nov 2026 01:00:00 GMT</pubDate>
-      <description>OpenAI reportedly raises an additional $11 billion at a $1.25 trillion valuation · Meta introduces Spaces, a new way to collaborate with your Muse agent · Physicl raises $10M to make the digital world real enough for robots · Ramp data shows AI spending stalling just as Anthropic nears its IPO · Partnering with Hacktron to find vulnerabilities in OpenAI’s systems · You know the launch market is tough when satellite companies start building rockets · SonicWall warns of new SSL-VPN MFA bypass flaw exploited in attacks · 68.4% respondents in survey plan job change in 2027; half seek 31%-plus pay hike: Survey · Quess Corp crosses 5-lakh workforce milestone, adds over 20,000 associates in Q2 FY27</description>
     </item>
   </channel>
 </rss>
