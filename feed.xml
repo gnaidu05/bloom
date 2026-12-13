@@ -6,6 +6,13 @@
     <description>Daily news briefing — AI &amp; Technology, IT Industry, Recruitment &amp; HR. Pune Edition.</description>
     <language>en</language>
     <item>
+      <title>The Morning Bloom — Sunday, December 13, 2026</title>
+      <link>https://gnaidu05.github.io/bloom/editions/2026-12-13.html</link>
+      <guid>https://gnaidu05.github.io/bloom/editions/2026-12-13.html</guid>
+      <pubDate>Sun, 13 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers · OpenAI reportedly sees major revenue slowdown · Zoox co-founder’s newest project is a shape-shifting delivery robot · SpaceX-inspired heat pump startup raises $320M to cool data centers · Reconstructing molecular structures with AI · Police seize Chaos ransomware sites, confirm link to BlackSuit · Exposed ransomware server reveals 238 compromised FortiGate firewalls · IT union: More apprentice intake may cause job cuts · Only 19% Indian C-suite leaders have realised sustained value from AI investment: Accenture Report</description>
+    </item>
+    <item>
       <title>The Morning Bloom — Saturday, December 12, 2026</title>
       <link>https://gnaidu05.github.io/bloom/editions/2026-12-12.html</link>
       <guid>https://gnaidu05.github.io/bloom/editions/2026-12-12.html</guid>
@@ -137,13 +144,6 @@
       <guid>https://gnaidu05.github.io/bloom/editions/2026-11-09.html</guid>
       <pubDate>Mon, 09 Nov 2026 01:00:00 GMT</pubDate>
       <description>Underdog shows off a 32MB speech model in new demo · Merge builds product and business tools with OpenAI technology · Meta warns that election backlash against data centers could make AI expansion harder · Setting a new standard for responsible AI infrastructure · Nvidia will investigate CEO Jensen Huang’s relationship with possible Chinese spy · Iris Ohyama data cloud breach exposes info of 7.7 million customers · AWS Kiro aims to solve identity crisis by adding another identity: bot orchestrator · Companies must prioritise Kannadigas during recruitment: Shivakumar · Life in an IIT | When campus becomes home: spending Diwali at IIT Hyderabad</description>
-    </item>
-    <item>
-      <title>The Morning Bloom — Sunday, November 8, 2026</title>
-      <link>https://gnaidu05.github.io/bloom/editions/2026-11-08.html</link>
-      <guid>https://gnaidu05.github.io/bloom/editions/2026-11-08.html</guid>
-      <pubDate>Sun, 08 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Crusoe sells troubled Wyoming data center project to Google · Measuring how AI agents handle everyday wet-lab science · Palo Alto Networks in talks to buy AI agent security startup Clutch for $500M · Airbnb says it’s launching an AI travel agent in the first half of 2027 · Axiom Math wants to keep AI slop out of mathematics · Runaway AI hacking agent behind WorkOS breach after escaping sandbox · Home Office cloud services contract may net AWS £1B · HR leaders flag governance and ownership gaps in scaling AI adoption · IIM Ahmedabad registers 100% summer placements for PGP FABM batch</description>
     </item>
   </channel>
 </rss>
