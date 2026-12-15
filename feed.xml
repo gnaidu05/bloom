@@ -6,6 +6,13 @@
     <description>Daily news briefing — AI &amp; Technology, IT Industry, Recruitment &amp; HR. Pune Edition.</description>
     <language>en</language>
     <item>
+      <title>The Morning Bloom — Tuesday, December 15, 2026</title>
+      <link>https://gnaidu05.github.io/bloom/editions/2026-12-15.html</link>
+      <guid>https://gnaidu05.github.io/bloom/editions/2026-12-15.html</guid>
+      <pubDate>Tue, 15 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Perplexity raises at $35B valuation with participation from Nvidia · Is insurance the answer? · Kara raises $8.2M to cool AI chips with lab-grown diamonds · Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out · OpenAI’s Skydive offers high-speed voice-controlled computer use · Microsoft releases emergency fix for Windows Bluetooth issues · Oracle said it immediately sold Microsoft’s abandoned GPUs · Accenture suspects cheating, withdraws 80 IIT job offers · India Inc hiring leaders to shape public policy</description>
+    </item>
+    <item>
       <title>The Morning Bloom — Monday, December 14, 2026</title>
       <link>https://gnaidu05.github.io/bloom/editions/2026-12-14.html</link>
       <guid>https://gnaidu05.github.io/bloom/editions/2026-12-14.html</guid>
@@ -137,13 +144,6 @@
       <guid>https://gnaidu05.github.io/bloom/editions/2026-11-11.html</guid>
       <pubDate>Wed, 11 Nov 2026 01:00:00 GMT</pubDate>
       <description>Oura to acquire AI-native primary care startup Counsel Health for $625M · After challenging Google’s Android with Cyanogen, its co-founder takes aim at Windows for AI era · Anthropic sets IPO price range of $70 to $78 per share to reach an implied valuation of $1.404 trillion · Ring, known for its doorbell cameras, launches a home security drone and an enterprise security robot · Work at the Frontier: AI’s effect on freelance work · Hackers exploit trusted AWS access to breach multiple cloud environments · Cisco to link all future products to its SaaS-y Cloud Control management tool · IIT Roorkee offers winter training and internship in these 5 AI courses · Zoho founder Vembu warns India on AI-driven jobs crisis</description>
-    </item>
-    <item>
-      <title>The Morning Bloom — Tuesday, November 10, 2026</title>
-      <link>https://gnaidu05.github.io/bloom/editions/2026-11-10.html</link>
-      <guid>https://gnaidu05.github.io/bloom/editions/2026-11-10.html</guid>
-      <pubDate>Tue, 10 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Meta releases Muse Ember, a new lightweight model for agent execution · Anthropic releases new Mythos and Fable models amid RSI concerns · Jensen Huang’s affair with alleged Chinese spy puts Nvidia’s China ambitions under scrutiny · Anthropic joins AI’s natural gas frenzy, buys $3.4B worth of turbines · Innovating with AI in the special chemicals industry · Japanese homeware giant pulls online store after cloud breach puts 7.7M records at risk · N-able takes cloud platform offline after 30+ "zero-days" published · Gita Gopinath warns of correction in AI boom · IIT Hyderabad offers Forward Deployed Engineering practitioner programme; classes start on December 5</description>
     </item>
   </channel>
 </rss>
