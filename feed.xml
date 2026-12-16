@@ -6,6 +6,13 @@
     <description>Daily news briefing — AI &amp; Technology, IT Industry, Recruitment &amp; HR. Pune Edition.</description>
     <language>en</language>
     <item>
+      <title>The Morning Bloom — Wednesday, December 16, 2026</title>
+      <link>https://gnaidu05.github.io/bloom/editions/2026-12-16.html</link>
+      <guid>https://gnaidu05.github.io/bloom/editions/2026-12-16.html</guid>
+      <pubDate>Wed, 16 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation · AI use is accelerating. So is the gap between companies. · A new kind of cyberattack is targeting coding agents · AI agents are running into a busywork problem · Gemini Decision 2: A frontier decision model · Oracle AI cloud backlog takes a hit from US chip restrictions · Microsoft hotpatches a hotpatch again · AI to improve yields, speed up product development at PCBL: MD Nilesh Koul · AI could affect 20% of India's IT workforce in next three to four years</description>
+    </item>
+    <item>
       <title>The Morning Bloom — Tuesday, December 15, 2026</title>
       <link>https://gnaidu05.github.io/bloom/editions/2026-12-15.html</link>
       <guid>https://gnaidu05.github.io/bloom/editions/2026-12-15.html</guid>
@@ -137,13 +144,6 @@
       <guid>https://gnaidu05.github.io/bloom/editions/2026-11-12.html</guid>
       <pubDate>Thu, 12 Nov 2026 01:00:00 GMT</pubDate>
       <description>Cogent and OpenAI build cyber defense factories for enterprises · OpenAI’s quarterly revenue reportedly crosses $10B for the first time · Plurai wants to help AI agents work better using the same approach that helped get self-driving cars to roads · All 7 Anthropic founders will each cash out about $250M in IPO · Introducing AlphaProof Code: a breakthrough in verifying complex software at depth · Maersk confirms data breach as WhiteArmor ransomware demands $5 million · N-able releases security hotfixes for zero-day vulnerabilities · US-China AI race could face financial setbacks, mass layoffs over next three years: Report · Research claims that many companies in the US are calling back employees they fired and replaced by AI; and it</description>
-    </item>
-    <item>
-      <title>The Morning Bloom — Wednesday, November 11, 2026</title>
-      <link>https://gnaidu05.github.io/bloom/editions/2026-11-11.html</link>
-      <guid>https://gnaidu05.github.io/bloom/editions/2026-11-11.html</guid>
-      <pubDate>Wed, 11 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Oura to acquire AI-native primary care startup Counsel Health for $625M · After challenging Google’s Android with Cyanogen, its co-founder takes aim at Windows for AI era · Anthropic sets IPO price range of $70 to $78 per share to reach an implied valuation of $1.404 trillion · Ring, known for its doorbell cameras, launches a home security drone and an enterprise security robot · Work at the Frontier: AI’s effect on freelance work · Hackers exploit trusted AWS access to breach multiple cloud environments · Cisco to link all future products to its SaaS-y Cloud Control management tool · IIT Roorkee offers winter training and internship in these 5 AI courses · Zoho founder Vembu warns India on AI-driven jobs crisis</description>
     </item>
   </channel>
 </rss>
