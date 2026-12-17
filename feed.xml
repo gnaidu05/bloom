@@ -6,6 +6,13 @@
     <description>Daily news briefing — AI &amp; Technology, IT Industry, Recruitment &amp; HR. Pune Edition.</description>
     <language>en</language>
     <item>
+      <title>The Morning Bloom — Thursday, December 17, 2026</title>
+      <link>https://gnaidu05.github.io/bloom/editions/2026-12-17.html</link>
+      <guid>https://gnaidu05.github.io/bloom/editions/2026-12-17.html</guid>
+      <pubDate>Thu, 17 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Google launches Titanium, its first dedicated frontier cyber model · Cognition acquires Zellic, its second cyber acquisition in as many months · Cyera, a cybersecurity startup focused on agent safety, raises $1B · Ramp’s valuation nearly doubles in 6 months with $3B raise · Making data security an advantage in the AI era · 24 states challenge Trump admin's "unlawful power grab" over sports gambling · The satellite launch market is broken—how might we fix it? · As student stress mounts, Kota's coaching industry seeks a remedy · Nestlé pushes employees to build AI solutions for business problems: CHRO Nitu Bhushan</description>
+    </item>
+    <item>
       <title>The Morning Bloom — Wednesday, December 16, 2026</title>
       <link>https://gnaidu05.github.io/bloom/editions/2026-12-16.html</link>
       <guid>https://gnaidu05.github.io/bloom/editions/2026-12-16.html</guid>
@@ -137,13 +144,6 @@
       <guid>https://gnaidu05.github.io/bloom/editions/2026-11-13.html</guid>
       <pubDate>Fri, 13 Nov 2026 01:00:00 GMT</pubDate>
       <description>Jensen Huang’s exit puts Nvidia’s support for open source in question · How Amplitude ships product improvements in 1–2 days with OpenAI · Hugging Face CEO vows to keep fighting for open source AI after Jensen Huang’s exit · Nebius tests the neocloud playbook with $40 billion in planned spending · Nectar launches an AI agent to automate creator discovery and outreach for brands · Google rolls out Gemini 4 Hydrogen, finally replacing 3.8 Flash · Microsoft struggling to fix massive cloud outage that's taken down email and Intune · Piramal Finance sees productivity gains as AI adoption expands · Nvidia board meets to decide CEO Jensen Huang's future, source says</description>
-    </item>
-    <item>
-      <title>The Morning Bloom — Thursday, November 12, 2026</title>
-      <link>https://gnaidu05.github.io/bloom/editions/2026-11-12.html</link>
-      <guid>https://gnaidu05.github.io/bloom/editions/2026-11-12.html</guid>
-      <pubDate>Thu, 12 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Cogent and OpenAI build cyber defense factories for enterprises · OpenAI’s quarterly revenue reportedly crosses $10B for the first time · Plurai wants to help AI agents work better using the same approach that helped get self-driving cars to roads · All 7 Anthropic founders will each cash out about $250M in IPO · Introducing AlphaProof Code: a breakthrough in verifying complex software at depth · Maersk confirms data breach as WhiteArmor ransomware demands $5 million · N-able releases security hotfixes for zero-day vulnerabilities · US-China AI race could face financial setbacks, mass layoffs over next three years: Report · Research claims that many companies in the US are calling back employees they fired and replaced by AI; and it</description>
     </item>
   </channel>
 </rss>
