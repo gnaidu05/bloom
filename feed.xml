@@ -6,6 +6,13 @@
     <description>Daily news briefing — AI &amp; Technology, IT Industry, Recruitment &amp; HR. Pune Edition.</description>
     <language>en</language>
     <item>
+      <title>The Morning Bloom — Friday, December 18, 2026</title>
+      <link>https://gnaidu05.github.io/bloom/editions/2026-12-18.html</link>
+      <guid>https://gnaidu05.github.io/bloom/editions/2026-12-18.html</guid>
+      <pubDate>Fri, 18 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Mistral takes aim at China’s open AI dominance with two new models · Pocket says it has sold 600k devices as it preps to launch an agent for work automation · Grok offered suicide advice to a man who gambled away his savings, lawsuit says · Meta’s Muse can now make images and videos, so brace for holiday AI slop · How Deutsche Telekom turns conversation into connection · Redis suffers security breach exposing customer database backups · Apple and Micron announce $8.5 billion deal for American-made memory · Anaptyss plans to add 1,000 niche-skilled professionals in India by Dec 2027 · Anthropic says it has more AI agents at work now, outnumbering employees by 8:1</description>
+    </item>
+    <item>
       <title>The Morning Bloom — Thursday, December 17, 2026</title>
       <link>https://gnaidu05.github.io/bloom/editions/2026-12-17.html</link>
       <guid>https://gnaidu05.github.io/bloom/editions/2026-12-17.html</guid>
@@ -137,13 +144,6 @@
       <guid>https://gnaidu05.github.io/bloom/editions/2026-11-14.html</guid>
       <pubDate>Sat, 14 Nov 2026 01:00:00 GMT</pubDate>
       <description>AI agent startup LangChain hits $3B valuation · ChatGPT’s new Wallet lets AI agents shop and check out for you · SoftBank’s billion-dollar loss may have put a cap on AI’s natural gas ambitions · Export-banned Nvidia chips are behind China’s most powerful AI models — uh-oh, Jensen! · Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders say · How one AI agent exposed five critical enterprise security gaps · Microsoft doesn’t ‘have an ETA for full recovery’ on outage yet · AI to create more jobs than it kills by 2030, net gain of 1.7 million globally: Report · Qualcomm begins India layoffs amid global workforce restructuring</description>
-    </item>
-    <item>
-      <title>The Morning Bloom — Friday, November 13, 2026</title>
-      <link>https://gnaidu05.github.io/bloom/editions/2026-11-13.html</link>
-      <guid>https://gnaidu05.github.io/bloom/editions/2026-11-13.html</guid>
-      <pubDate>Fri, 13 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Jensen Huang’s exit puts Nvidia’s support for open source in question · How Amplitude ships product improvements in 1–2 days with OpenAI · Hugging Face CEO vows to keep fighting for open source AI after Jensen Huang’s exit · Nebius tests the neocloud playbook with $40 billion in planned spending · Nectar launches an AI agent to automate creator discovery and outreach for brands · Google rolls out Gemini 4 Hydrogen, finally replacing 3.8 Flash · Microsoft struggling to fix massive cloud outage that's taken down email and Intune · Piramal Finance sees productivity gains as AI adoption expands · Nvidia board meets to decide CEO Jensen Huang's future, source says</description>
     </item>
   </channel>
 </rss>
