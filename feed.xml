@@ -6,6 +6,13 @@
     <description>Daily news briefing — AI &amp; Technology, IT Industry, Recruitment &amp; HR. Pune Edition.</description>
     <language>en</language>
     <item>
+      <title>The Morning Bloom — Saturday, December 19, 2026</title>
+      <link>https://gnaidu05.github.io/bloom/editions/2026-12-19.html</link>
+      <guid>https://gnaidu05.github.io/bloom/editions/2026-12-19.html</guid>
+      <pubDate>Sat, 19 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Thinking Machines launches its real-time AI model in limited preview · EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension · Anthropic wants to pace AI development. Wall Street is betting on acceleration. · Staying in the loop: Measuring human oversight of agent-mediated AI research · From better models to faster inference with Etched · 1Password to ditch corporate Linux devices after bogus job interview led to breach · US power grid operator warns of rolling blackouts next summer due to datacenter electricity demand · Zypp Electric gives freshers a shot at the CEO's office · L&amp;T’s productivity puzzle</description>
+    </item>
+    <item>
       <title>The Morning Bloom — Friday, December 18, 2026</title>
       <link>https://gnaidu05.github.io/bloom/editions/2026-12-18.html</link>
       <guid>https://gnaidu05.github.io/bloom/editions/2026-12-18.html</guid>
@@ -137,13 +144,6 @@
       <guid>https://gnaidu05.github.io/bloom/editions/2026-11-15.html</guid>
       <pubDate>Sun, 15 Nov 2026 01:00:00 GMT</pubDate>
       <description>The AI graveyard: a running list of projects and startups that didn’t make it · Shield helps technicians hand off legacy portal work with OpenAI · Democrats launch Nvidia investigation, write scathing letter on Huang’s ‘scheme’ with Trump · Introducing ChatGPT Wallet · Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasi · Lego marketplace BrickLink in pieces after 'unusual activity' takes it offline for almost a week · Microsoft’s global outage may be worse than Amazon's or CrowdStrike's, expert says · What's redefining India's employment landscape? AI, talent gaps and labour reforms and what it means · Omnicom Global Solutions appoints Acquelia Colaco as Chief People Officer</description>
-    </item>
-    <item>
-      <title>The Morning Bloom — Saturday, November 14, 2026</title>
-      <link>https://gnaidu05.github.io/bloom/editions/2026-11-14.html</link>
-      <guid>https://gnaidu05.github.io/bloom/editions/2026-11-14.html</guid>
-      <pubDate>Sat, 14 Nov 2026 01:00:00 GMT</pubDate>
-      <description>AI agent startup LangChain hits $3B valuation · ChatGPT’s new Wallet lets AI agents shop and check out for you · SoftBank’s billion-dollar loss may have put a cap on AI’s natural gas ambitions · Export-banned Nvidia chips are behind China’s most powerful AI models — uh-oh, Jensen! · Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders say · How one AI agent exposed five critical enterprise security gaps · Microsoft doesn’t ‘have an ETA for full recovery’ on outage yet · AI to create more jobs than it kills by 2030, net gain of 1.7 million globally: Report · Qualcomm begins India layoffs amid global workforce restructuring</description>
     </item>
   </channel>
 </rss>
