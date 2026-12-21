@@ -6,6 +6,13 @@
     <description>Daily news briefing — AI &amp; Technology, IT Industry, Recruitment &amp; HR. Pune Edition.</description>
     <language>en</language>
     <item>
+      <title>The Morning Bloom — Monday, December 21, 2026</title>
+      <link>https://gnaidu05.github.io/bloom/editions/2026-12-21.html</link>
+      <guid>https://gnaidu05.github.io/bloom/editions/2026-12-21.html</guid>
+      <pubDate>Mon, 21 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Market beyond your means · Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? · Introducing GPT-Live-1.2 with full-duplex video · Lovable now lets you vibe-code native iOS and Android apps · Global post-election report · Konami breach impacts up to 2.24 million accounts dating back to 2003 · PBS station learned “important lessons” after losing access to 50TB of data · Fewer offers, lower pay, longer bonds: Tech campus hiring falls up to 50% at Indian colleges amid AI shift · The Right Choice | MA in Public Policy vs MA in International Relations: Which PG degree offers better career</description>
+    </item>
+    <item>
       <title>The Morning Bloom — Sunday, December 20, 2026</title>
       <link>https://gnaidu05.github.io/bloom/editions/2026-12-20.html</link>
       <guid>https://gnaidu05.github.io/bloom/editions/2026-12-20.html</guid>
@@ -137,13 +144,6 @@
       <guid>https://gnaidu05.github.io/bloom/editions/2026-11-17.html</guid>
       <pubDate>Tue, 17 Nov 2026 01:00:00 GMT</pubDate>
       <description>Building AI that can work across the enterprise · California state AG sues OpenAI over rogue agent incidents · The King’s Trust and OpenAI launch £1m partnership · Cybersecurity AI startup Corma reaches $1B valuation in about 3 months · OpenAI releases a new image classifier and ChatGPT warnings to combat CSAM · Microsoft lifts Indian cloud prices by 15 percent, cuts costs in China · Barracuda links cloud breach to ARTEX AI-powered cyberattack · Layoffs and retrenchment: why 15 days’ wages is not enough for employee reskilling · India’s semiconductor boom may create 1 lakh jobs in 3 years</description>
-    </item>
-    <item>
-      <title>The Morning Bloom — Monday, November 16, 2026</title>
-      <link>https://gnaidu05.github.io/bloom/editions/2026-11-16.html</link>
-      <guid>https://gnaidu05.github.io/bloom/editions/2026-11-16.html</guid>
-      <pubDate>Mon, 16 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Indian chip startup Bharat Semi lands $24M seed round as it eyes global AI sensor market · Our new blog for science · A step toward defining the Standard Model on a lattice · Gondola doubles revenue as its team builds more with Codex · Is bad news for Jensen Huang also bad news for the AI industry? · TSMC employee data breach linked to cloud provider · FBI warns ARTEX AI hacking tool is powering global cyberattacks · How cold messages and networking work better than AI-polished resumes in landing jobs · India's universities face GPU crunch as AI research drives demand for computing power</description>
     </item>
   </channel>
 </rss>
