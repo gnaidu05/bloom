@@ -6,6 +6,13 @@
     <description>Daily news briefing — AI &amp; Technology, IT Industry, Recruitment &amp; HR. Pune Edition.</description>
     <language>en</language>
     <item>
+      <title>The Morning Bloom — Tuesday, December 22, 2026</title>
+      <link>https://gnaidu05.github.io/bloom/editions/2026-12-22.html</link>
+      <guid>https://gnaidu05.github.io/bloom/editions/2026-12-22.html</guid>
+      <pubDate>Tue, 22 Dec 2026 01:00:00 GMT</pubDate>
+      <description>OpenAI is loosening restrictions on its models for cybersecurity pros · Earendil releases Pi Roam, an open source agentic operating system · OpenAI wants partners for GPT-Ada, a powerful unreleased AI model · OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots · Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak · Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain · Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions · My priority is to future-proof Wipro for the AI era, says CEO Srini Pallia · IIM Lucknow students to get AI internships, research opportunities under new industry partnership</description>
+    </item>
+    <item>
       <title>The Morning Bloom — Monday, December 21, 2026</title>
       <link>https://gnaidu05.github.io/bloom/editions/2026-12-21.html</link>
       <guid>https://gnaidu05.github.io/bloom/editions/2026-12-21.html</guid>
@@ -137,13 +144,6 @@
       <guid>https://gnaidu05.github.io/bloom/editions/2026-11-18.html</guid>
       <pubDate>Wed, 18 Nov 2026 01:00:00 GMT</pubDate>
       <description>Model ML raises $250M to automate investment banking grunt work · Isomorphic Labs raises $5B as it looks to take drug candidates to clinical trials · Nvidia promises that revenue will keep soaring — for now · Broadening access to AI for scientists · How Revolut raises ambition without lowering the bar · Tor releases emergency update amid ongoing DDoS attack · Flipper Devices launches $399 ‘Flipper One’ Linux-based multi-tool · UpGrad launches advisory arm 'upGrad Next' to help enterprises navigate AI-led transformation · UPSC pushes AI-driven exam security, seeks uniform recruitment standards across states</description>
-    </item>
-    <item>
-      <title>The Morning Bloom — Tuesday, November 17, 2026</title>
-      <link>https://gnaidu05.github.io/bloom/editions/2026-11-17.html</link>
-      <guid>https://gnaidu05.github.io/bloom/editions/2026-11-17.html</guid>
-      <pubDate>Tue, 17 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Building AI that can work across the enterprise · California state AG sues OpenAI over rogue agent incidents · The King’s Trust and OpenAI launch £1m partnership · Cybersecurity AI startup Corma reaches $1B valuation in about 3 months · OpenAI releases a new image classifier and ChatGPT warnings to combat CSAM · Microsoft lifts Indian cloud prices by 15 percent, cuts costs in China · Barracuda links cloud breach to ARTEX AI-powered cyberattack · Layoffs and retrenchment: why 15 days’ wages is not enough for employee reskilling · India’s semiconductor boom may create 1 lakh jobs in 3 years</description>
     </item>
   </channel>
 </rss>
