@@ -6,6 +6,13 @@
     <description>Daily news briefing — AI &amp; Technology, IT Industry, Recruitment &amp; HR. Pune Edition.</description>
     <language>en</language>
     <item>
+      <title>The Morning Bloom — Wednesday, December 23, 2026</title>
+      <link>https://gnaidu05.github.io/bloom/editions/2026-12-23.html</link>
+      <guid>https://gnaidu05.github.io/bloom/editions/2026-12-23.html</guid>
+      <pubDate>Wed, 23 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Bringing real-time security oversight to AI agents · Anthropic releases new Sonnet and Opus models with enhanced 3D skills · AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out · OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence · Have your Muse talk to my Muse, and we’ll get something on the calendar · Hackers breach Microsoft Cloud Partner environments at Dicker Data · Ivanti shuts down ITSM cloud services after AI-driven cyberattack · Gujarat makes AI foundation learning compulsory for all first-year students in colleges, universities · Harvard opens 2027-28 Berkman Klein Centre fellowship on AI and internet research</description>
+    </item>
+    <item>
       <title>The Morning Bloom — Tuesday, December 22, 2026</title>
       <link>https://gnaidu05.github.io/bloom/editions/2026-12-22.html</link>
       <guid>https://gnaidu05.github.io/bloom/editions/2026-12-22.html</guid>
@@ -137,13 +144,6 @@
       <guid>https://gnaidu05.github.io/bloom/editions/2026-11-19.html</guid>
       <pubDate>Thu, 19 Nov 2026 01:00:00 GMT</pubDate>
       <description>Felicis leads $7.5M bet on Unsiloed AI to make enterprise documents usable by AI agents · Satya Nadella predicts AI agents will reshuffle the economics of the web · Research acceleration: The jagged frontier · Managing frontier AI risk: From training to deployment · India’s Humyn Labs raises $47M to feed US robotics companies the data they need · Anthropic decides to go head-to-head with GTA VI release, schedules IPO for the same day · AI-powered cyber threats are changing the rules of enterprise recovery · Contract staffing in India's IT sector grows 10.1%, outpacing permanent technology employment growth by over f · IT hiring slowdown weighs on corporate travel demand, says Lemon Tree chairman</description>
-    </item>
-    <item>
-      <title>The Morning Bloom — Wednesday, November 18, 2026</title>
-      <link>https://gnaidu05.github.io/bloom/editions/2026-11-18.html</link>
-      <guid>https://gnaidu05.github.io/bloom/editions/2026-11-18.html</guid>
-      <pubDate>Wed, 18 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Model ML raises $250M to automate investment banking grunt work · Isomorphic Labs raises $5B as it looks to take drug candidates to clinical trials · Nvidia promises that revenue will keep soaring — for now · Broadening access to AI for scientists · How Revolut raises ambition without lowering the bar · Tor releases emergency update amid ongoing DDoS attack · Flipper Devices launches $399 ‘Flipper One’ Linux-based multi-tool · UpGrad launches advisory arm 'upGrad Next' to help enterprises navigate AI-led transformation · UPSC pushes AI-driven exam security, seeks uniform recruitment standards across states</description>
     </item>
   </channel>
 </rss>
