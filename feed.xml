@@ -6,6 +6,13 @@
     <description>Daily news briefing — AI &amp; Technology, IT Industry, Recruitment &amp; HR. Pune Edition.</description>
     <language>en</language>
     <item>
+      <title>The Morning Bloom — Thursday, December 24, 2026</title>
+      <link>https://gnaidu05.github.io/bloom/editions/2026-12-24.html</link>
+      <guid>https://gnaidu05.github.io/bloom/editions/2026-12-24.html</guid>
+      <pubDate>Thu, 24 Dec 2026 01:00:00 GMT</pubDate>
+      <description>Inside Anthropic, AI agents run the show and humans try to catch up · Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed · Why biologists sense an AI reckoning ahead · Another AI employee leaves Google over frontier pacing concerns · Proton takes on Google Translate with a privacy-focused translation service · AI layoffs could deprive the UK of enough tax to pay all the bills · Happy Linux 7.4 release to all who celebrate: What’s inside · Accenture deploys 22 AI agents, reports 50-60% productivity gains in software development · AI cannot replace human judgment in critical business decisions, say tech leaders</description>
+    </item>
+    <item>
       <title>The Morning Bloom — Wednesday, December 23, 2026</title>
       <link>https://gnaidu05.github.io/bloom/editions/2026-12-23.html</link>
       <guid>https://gnaidu05.github.io/bloom/editions/2026-12-23.html</guid>
@@ -137,13 +144,6 @@
       <guid>https://gnaidu05.github.io/bloom/editions/2026-11-20.html</guid>
       <pubDate>Fri, 20 Nov 2026 01:00:00 GMT</pubDate>
       <description>Anthropic’s IPO could deliver $156B to charity · Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO · Apple may be developing its own AI agent that runs your Mac · Anthropic’s IPO puts AI’s circular financing boom to the test · Anthropic hits Nasdaq exchanges at $111, 33% above IPO price · Five warning signs of ransomware breach before encryption or data theft · NVIDIA investigating Gentlemen ransomware breach claims · IIM Calcutta introduces AI-powered product management course for working professionals · Anthropic IPO to mint thousands of millionaires</description>
-    </item>
-    <item>
-      <title>The Morning Bloom — Thursday, November 19, 2026</title>
-      <link>https://gnaidu05.github.io/bloom/editions/2026-11-19.html</link>
-      <guid>https://gnaidu05.github.io/bloom/editions/2026-11-19.html</guid>
-      <pubDate>Thu, 19 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Felicis leads $7.5M bet on Unsiloed AI to make enterprise documents usable by AI agents · Satya Nadella predicts AI agents will reshuffle the economics of the web · Research acceleration: The jagged frontier · Managing frontier AI risk: From training to deployment · India’s Humyn Labs raises $47M to feed US robotics companies the data they need · Anthropic decides to go head-to-head with GTA VI release, schedules IPO for the same day · AI-powered cyber threats are changing the rules of enterprise recovery · Contract staffing in India's IT sector grows 10.1%, outpacing permanent technology employment growth by over f · IT hiring slowdown weighs on corporate travel demand, says Lemon Tree chairman</description>
     </item>
   </channel>
 </rss>
