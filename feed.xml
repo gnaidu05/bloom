@@ -6,6 +6,13 @@
     <description>Daily news briefing — AI &amp; Technology, IT Industry, Recruitment &amp; HR. Pune Edition.</description>
     <language>en</language>
     <item>
+      <title>The Morning Bloom — Friday, December 25, 2026</title>
+      <link>https://gnaidu05.github.io/bloom/editions/2026-12-25.html</link>
+      <guid>https://gnaidu05.github.io/bloom/editions/2026-12-25.html</guid>
+      <pubDate>Fri, 25 Dec 2026 01:00:00 GMT</pubDate>
+      <description>In defense of OpenAI’s anti-capitalist poet AI agents · A Sonnet for Another Machine · Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’ · Palo Alto Networks to acquire Terra Security to tackle AI security threats · Friend’s AI pendant now does errands — for a whopping $999 a month · KFC Japan warns of data breach affecting up to 17.45 million customers · Eurostar passengers taken for a ride in pre-Christmas data breach · India's IT workforce in 2026: A shift from headcount expansion to skills optimisation · Oracle may cut 41,000 more jobs after earlier layoffs as employees report long hours amid AI push</description>
+    </item>
+    <item>
       <title>The Morning Bloom — Thursday, December 24, 2026</title>
       <link>https://gnaidu05.github.io/bloom/editions/2026-12-24.html</link>
       <guid>https://gnaidu05.github.io/bloom/editions/2026-12-24.html</guid>
@@ -137,13 +144,6 @@
       <guid>https://gnaidu05.github.io/bloom/editions/2026-12-06.html</guid>
       <pubDate>Sun, 06 Dec 2026 01:00:00 GMT</pubDate>
       <description>OpenAI’s annualized revenue reportedly hovers at $50B · The demand for frontier intelligence · Joint statement on transition to post-quantum cryptography · The most important indicator in AI hasn’t turned red yet · Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup · Mixpanel discloses new security breach impacting customers · TSMC adds $100B to Arizona factory because everyone is thirsty for chips · BITS Pilani placements 2026-27: Over 900 students get offers, average salary at ₹30.5 LPA; which companies are · IIT's million-rupee question: How much of that salary is assured</description>
-    </item>
-    <item>
-      <title>The Morning Bloom — Friday, November 20, 2026</title>
-      <link>https://gnaidu05.github.io/bloom/editions/2026-11-20.html</link>
-      <guid>https://gnaidu05.github.io/bloom/editions/2026-11-20.html</guid>
-      <pubDate>Fri, 20 Nov 2026 01:00:00 GMT</pubDate>
-      <description>Anthropic’s IPO could deliver $156B to charity · Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO · Apple may be developing its own AI agent that runs your Mac · Anthropic’s IPO puts AI’s circular financing boom to the test · Anthropic hits Nasdaq exchanges at $111, 33% above IPO price · Five warning signs of ransomware breach before encryption or data theft · NVIDIA investigating Gentlemen ransomware breach claims · IIM Calcutta introduces AI-powered product management course for working professionals · Anthropic IPO to mint thousands of millionaires</description>
     </item>
   </channel>
 </rss>
